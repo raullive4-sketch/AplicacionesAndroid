@@ -1,0 +1,22 @@
+[
+{
+"nombre": "Alfita Tv",
+"Descripcion": "Reproductor de peliculas y videos",
+"Imagen": "https://er3.ses.com/ht.png",
+"Version": "3.2.2",
+"Url": "http://aftv.news/8396146",
+"Nota": "Necesario Desinstalar La Version Instalada",
+"Paquete": "com.ninja.ses",
+"Dispositivo": "Movil y Tv"
+},
+{
+"nombre": " Oleada Tv",
+"Descripcion": "Navega Libre Con Nuestros Servidores Von Dedicados En Diferentes Zonas",
+"Imagen": "https://www.ses.com/er.png",
+"Version": "1.3.2",
+"Url": "http://aftv.news/9449226",
+"Nota": "No Es Necesario Desinstalar La Version Instalada",
+"Paquete": "com.ctr.ses",
+"Dispositivo" "Tv"
+}
+]
