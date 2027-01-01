@@ -5,7 +5,12 @@
 "Imagen": "https://placehold.co/160x160/4F46E5/FFFFFF?text=AlfitaTV",
 "Version": "1.58",
 "Url": "http://aftv.news/8396146",
-"Nota": "Enlace 1 (Dropbox). Actualizar solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo). Alternos: http://aftv.news/2811842 (MediaFire) · https://l1nq.com/zs5t5sm",
+"Urls": [
+"http://aftv.news/8396146",
+"http://aftv.news/2811842",
+"https://l1nq.com/zs5t5sm"
+],
+"Nota": "Actualiza solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo)",
 "Paquete": "com.bixmax.global",
 "Dispositivo": "Movil y Tv"
 },
@@ -15,7 +20,12 @@
 "Imagen": "https://placehold.co/160x160/00A99D/FFFFFF?text=OleadaTV",
 "Version": "5.0.5",
 "Url": "http://aftv.news/2308181",
-"Nota": "Enlace 1 (MediaFire). Actualizar solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo). Alternos: http://aftv.news/9449226 · http://aftv.news/2625797 (Dropbox) · https://l1nq.com/vaqa8ht",
+"Urls": [
+"http://aftv.news/2308181",
+"http://aftv.news/9449226",
+"http://aftv.news/2625797"
+],
+"Nota": "Actualiza solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo)",
 "Paquete": "com.google.android.youtube.tvpremium12",
 "Dispositivo": "Tv"
 },
@@ -25,7 +35,11 @@
 "Imagen": "https://placehold.co/160x160/7C3AED/FFFFFF?text=Gorila",
 "Version": "1.0.1",
 "Url": "http://aftv.news/1254939",
-"Nota": "Enlace 1 (Dropbox). Actualizar solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo). Alternos: https://l1nq.com/8z2wr6x",
+"Urls": [
+"http://aftv.news/1254939",
+"https://l1nq.com/8z2wr6x"
+],
+"Nota": "Actualiza solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo)",
 "Paquete": "cc.kronosplay.tv",
 "Dispositivo": "Tv"
 },
@@ -35,7 +49,11 @@
 "Imagen": "https://placehold.co/160x160/E8590C/FFFFFF?text=NinjaTV",
 "Version": "2.6",
 "Url": "http://aftv.news/6477090",
-"Nota": "Enlace 1 (Dropbox). Actualizar solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo). Alternos: https://l1nq.com/stsdhdr",
+"Urls": [
+"http://aftv.news/6477090",
+"https://l1nq.com/stsdhdr"
+],
+"Nota": "Actualiza solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo)",
 "Paquete": "com.codeerror.ninjatv",
 "Dispositivo": "Tv"
 },
@@ -45,7 +63,11 @@
 "Imagen": "https://placehold.co/160x160/16A34A/FFFFFF?text=ZeusTV",
 "Version": "6.5.9",
 "Url": "http://aftv.news/4735401",
-"Nota": "Enlace 1 (Dropbox). Actualizar solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo). Alternos: https://l1nq.com/9k332xd",
+"Urls": [
+"http://aftv.news/4735401",
+"https://l1nq.com/9k332xd"
+],
+"Nota": "Actualiza solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo)",
 "Paquete": "com.codeerror.zeustv",
 "Dispositivo": "Tv"
 },
@@ -55,7 +77,12 @@
 "Imagen": "https://placehold.co/160x160/DC2626/FFFFFF?text=AlfitaLite",
 "Version": "1.50",
 "Url": "http://aftv.news/5265855",
-"Nota": "Enlace 1. Actualizar solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo). Alternos: https://l1nq.com/8b1u1w1 · http://aftv.news/4413364 (Dropbox)",
+"Urls": [
+"http://aftv.news/5265855",
+"https://l1nq.com/8b1u1w1",
+"http://aftv.news/4413364"
+],
+"Nota": "Actualiza solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo)",
 "Paquete": "com.novastrim.flix",
 "Dispositivo": "Movil"
 },
@@ -65,7 +92,11 @@
 "Imagen": "https://placehold.co/160x160/4F46E5/FFFFFF?text=WorldFlix",
 "Version": "1.7.234",
 "Url": "http://aftv.news/3531978",
-"Nota": "Usa el Enlace 2 (MediaFire): el Enlace 1 del texto apunta por error al APK de Alfita TV. Alternos: https://l1nq.com/hk6zrva (MediaFire)",
+"Urls": [
+"http://aftv.news/3531978",
+"https://l1nq.com/hk6zrva"
+],
+"Nota": "El Enlace 1 del texto original apunta por error al APK de Alfita TV, por eso no se incluye",
 "Paquete": "com.streamflixreborn.streamflix",
 "Dispositivo": "Movil y Tv"
 },
@@ -75,7 +106,12 @@
 "Imagen": "https://placehold.co/160x160/00A99D/FFFFFF?text=SpotubeLite",
 "Version": "1.6.0-spotube",
 "Url": "http://aftv.news/3175669",
-"Nota": "Enlace 1 (Dropbox). Actualizar solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo). Alternos: http://aftv.news/5456807 · https://l1nq.com/ro1ltea (MediaFire)",
+"Urls": [
+"http://aftv.news/3175669",
+"http://aftv.news/5456807",
+"https://l1nq.com/ro1ltea"
+],
+"Nota": "Actualiza solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo)",
 "Paquete": "com.maxrave.simpmusic",
 "Dispositivo": "Movil"
 },
@@ -85,7 +121,12 @@
 "Imagen": "https://placehold.co/160x160/1DB954/FFFFFF?text=SpotubePro",
 "Version": "1.5.0",
 "Url": "http://aftv.news/7073874",
-"Nota": "Enlace 1 (Dropbox). Actualizar solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo). Alternos: http://aftv.news/8277201 · https://l1nq.com/oqfovdg (MediaFire)",
+"Urls": [
+"http://aftv.news/7073874",
+"http://aftv.news/8277201",
+"https://l1nq.com/oqfovdg"
+],
+"Nota": "Actualiza solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo)",
 "Paquete": "com.music.spotui",
 "Dispositivo": "Movil"
 },
@@ -95,7 +136,12 @@
 "Imagen": "https://placehold.co/160x160/FF0000/FFFFFF?text=YouTube",
 "Version": "21.16.256",
 "Url": "http://aftv.news/9967657",
-"Nota": "Enlace 1 (Dropbox). Actualizar solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo). Alternos: http://aftv.news/8221979 · https://l1nq.com/w36t0c4 (MediaFire)",
+"Urls": [
+"http://aftv.news/9967657",
+"http://aftv.news/8221979",
+"https://l1nq.com/w36t0c4"
+],
+"Nota": "Actualiza solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo)",
 "Paquete": "app.morphe.android.youtube",
 "Dispositivo": "Movil"
 },
@@ -105,7 +151,12 @@
 "Imagen": "https://placehold.co/160x160/FF0000/FFFFFF?text=YTTV",
 "Version": "19.0.0",
 "Url": "http://aftv.news/8793403",
-"Nota": "Enlace 1 (Dropbox). Actualizar solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo). Alternos: http://aftv.news/3005352 · https://l1nq.com/txq3a99 (MediaFire)",
+"Urls": [
+"http://aftv.news/8793403",
+"http://aftv.news/3005352",
+"https://l1nq.com/txq3a99"
+],
+"Nota": "Actualiza solo cuando se indique y con el mismo tipo de enlace de la instalación (Downloader o Enlace Directo)",
 "Paquete": "com.google.android.youtube.tv",
 "Dispositivo": "Tv"
 }
